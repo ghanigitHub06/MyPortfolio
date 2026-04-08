@@ -219,7 +219,7 @@ export default function About() {
               {[
                 { value: "3+", label: "Projects", color: "green" },
                 { value: "21K+", label: "Community", color: "amber" },
-                { value: "1.1K+", label: "X Followers", color: "cyan" },
+                { value: "2.1K+", label: "X Followers", color: "cyan" },
               ].map(({ value, label, color }) => (
                 <div
                   key={label}
